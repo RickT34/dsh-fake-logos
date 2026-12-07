@@ -1,6 +1,6 @@
 {
   "name": "dsh-fake-logos",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "Replace the DeepSeek Harness sidebar and home hero logo with other AI coding product logos (Codex, Claude, Claude Code, OpenCode, Antigravity, Cursor, and more), a custom SVG/image/label, or hide it completely.",
   "license": "MIT",
